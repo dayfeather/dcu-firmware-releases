@@ -2,23 +2,23 @@
   "schema_version": 1,
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
-  "version": "1.0.6+0",
-  "asset_name": "FCI-1.0.6-TPC_T025B00099.bin",
-  "bytes": 174992,
-  "file_sha256": "4cbb0450d3156872faadf87d75dddca0bb2d980f8ae1124bdbf44f8f17315437",
+  "version": "1.0.7+0",
+  "asset_name": "FCI-1.0.7-TPC_T025B00099.bin",
+  "bytes": 174595,
+  "file_sha256": "ef2e391a21cb46a6683c76eb312be53d4d3f42f954e473813e5be3f553004a71",
   "supported_names": [
     "TPC_T025B00099"
   ],
-  "release_tag": "fci-v1.0.6+0",
+  "release_tag": "fci-v1.0.7+0",
   "requires_authentication": false,
-  "notes": "自製 FCI 00099：觸發測試 60 秒後停止閃燈並清除測試狀態；手動復歸提前停止，再次觸發重新計時。計時與指令測試通過，實體 60 秒測試待驗證。僅適用此 ID。",
+  "notes": "FCI 1.0.7（僅 TPC_T025B00099）：新增由維護 App 1.1.38 開關的持續 ADC 電流量測，約每秒更新、讀回確認、斷線與重開機預設停止。補上 ADC 初始化與併行鎖，讀取失敗／過期／超出範圍不作為 0 A；負載歷史改用實際 ADC，取消固定 12.3 A 測試值。保持原單次讀取、事件測試 60 秒停止及既有設定。使用原校正係數，實體感測器與安培準確度尚待驗證，非真 RMS 宣稱。軟體控制、ADC 換算及 App 測試通過，原 MCUboot 簽章已驗證；依使用者選擇，尚未安裝到實體 00099。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "oFeqnsTOQS6RTPSt",
-    "asset_name": "FCI-1.0.6-TPC_T025B00099.bin.enc",
-    "bytes": 175008,
-    "file_sha256": "6939b7e0c18d567676a31a9fddb35bd9652c9af5499fa3d704069a822a98b67a",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.6+0/FCI-1.0.6-TPC_T025B00099.bin.enc"
+    "nonce_base64": "2TdfUTi98YCrBZlo",
+    "asset_name": "FCI-1.0.7-TPC_T025B00099.bin.enc",
+    "bytes": 174611,
+    "file_sha256": "c499970c603ed57a32e180587bbfaa72c9c7db22c21660fb07d608a26a606137",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.7+0/FCI-1.0.7-TPC_T025B00099.bin.enc"
   }
 }
