@@ -2,30 +2,30 @@
   "schema_version": 1,
   "product": "DCU",
   "hardware_id": "raytac-mdbt50q-db-40",
-  "version": "1.1.30+0",
+  "version": "1.1.31+0",
   "ble_name": "TPC_T626B00001",
   "version_fields": {
     "major": 1,
     "minor": 1,
-    "patch": 30,
+    "patch": 31,
     "build": 0
   },
-  "release_tag": "v1.1.30",
-  "release_api": "https://api.github.com/repos/dayfeather/dcu-firmware-releases/releases/tags/v1.1.30",
-  "asset_name": "DCU-1.1.30+0.bin",
-  "bytes": 240787,
-  "file_sha256": "96a3f00b7c44c8bfd41e2c7662594fbaefa5f19decae1905dc3399c747f250a4",
+  "release_tag": "v1.1.31",
+  "release_api": "https://api.github.com/repos/dayfeather/dcu-firmware-releases/releases/tags/v1.1.31",
+  "asset_name": "DCU-1.1.31+0.bin",
+  "bytes": 242131,
+  "file_sha256": "fd4792cf4d17ac77a1db06effb36767b979774db2c5e6461ba5f71a911bf2bc6",
   "transport": "mcumgr-smp-ble",
   "confirmation": "test-then-confirm-active-image",
   "requires_authentication": false,
-  "notes": "DCU 1.1.30：新增 NB／Ethernet 傳送通道設定、儲存及狀態回報，保留 MQTT、Ethernet 與 FCI 指派設定。供 Raytac MDBT50Q-DB-40／nRF52840 使用，廣播名稱 TPC_T626B00001。配合支援雙通道的 STM32 韌體與新版維護 App。映像已驗證 MCUboot 簽章；先前 BLE 更新與設定保留已實測。NB 與 Ethernet 各曾成功上報，不代表長期穩定或所有歷史／控制功能已驗收。NTP 與 NB 月流量限制尚未實作。本次補發布既有 1.1.30 映像，並非新增 1.1.31。",
+  "notes": "DCU 1.1.31：新增比照提供樣本的 IEC Event 上報來源。從已連線且支援讀取的指派 FCI 取得實際事件位元值、最新事件紀錄時間，前後核對狀態後交由 STM32 產生 /T626B00001/Event XML。LoadProfiles 保持 48 筆原值及完整欄位。需搭配 20261214-iec-event-r1 或更新的 STM32 韌體。未連線、讀取失敗或時間無效不會生成假事件；輪詢並不保證捕捉每個瞬間事件。UART 佇列為有限 RAM，斷電可能遺失尚未上傳資料。保留 QoS2 完成確認；NB 使用相容後端的無損壓縮還原。紅板已 BLE OTA 實測開機、映像 hash 與確認，安裝設定、MQTT、傳送通道及指派均讀回一致。實際 FCI Event 上報仍待指派 FCI 重新可連線後驗證。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "+jJnWrHys6oX3zex",
-    "asset_name": "DCU-1.1.30+0.bin.enc",
-    "bytes": 240803,
-    "file_sha256": "0cd20fff788ef92ae5b4e5172d3f3a30bd63699b4c40945a9e3a7613596de16c",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/v1.1.30/DCU-1.1.30+0.bin.enc"
+    "nonce_base64": "eCJZLMoxkX2miS9m",
+    "asset_name": "DCU-1.1.31+0.bin.enc",
+    "bytes": 242147,
+    "file_sha256": "d7c7a9d22a05f838bf63a9f3f3d7e30552159183d08d0fe42060fa47591dee36",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/v1.1.31/DCU-1.1.31+0.bin.enc"
   }
 }
