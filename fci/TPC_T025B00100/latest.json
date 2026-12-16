@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "product": "FCI",
+  "hardware_id": "nrf52832-qfaa",
+  "version": "1.0.8+0",
+  "asset_name": "FCI-1.0.8-TPC_T025B00100.bin",
+  "bytes": 175618,
+  "file_sha256": "d1a6483497ac935ce95993b19b522290ec605a0a45aad2eaabdfa2f9aeb85e72",
+  "supported_names": [
+    "TPC_T025B00100"
+  ],
+  "release_tag": "fci-v1.0.8+0",
+  "requires_authentication": false,
+  "notes": "首次身分轉換版：僅適用 TPC_T025B00100。請先更新 App 1.1.39，再讓 App 自動選擇此檔案。首次開機把原本名稱、MAC 與晶片識別保存在獨立設定區；不改變 ID，保留電流量測與原設定。後續再檢查更新可取得共用版 1.0.9。軟體測試與簽章驗證通過；本次未直接更新實體板，請由使用者自行 App OTA。",
+  "identity_required": false,
+  "minimum_app_version": "1.1.39+41",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "key_id": "c08b78c70ee9fe58",
+    "nonce_base64": "swCPdy1qATbO6QLY",
+    "asset_name": "FCI-1.0.8-TPC_T025B00100.bin.enc",
+    "bytes": 175634,
+    "file_sha256": "85678289ca426461d39ada1cea9caa37a3bba437937fdebbfa215d95bf111fce",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.8+0/FCI-1.0.8-TPC_T025B00100.bin.enc"
+  }
+}
