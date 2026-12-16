@@ -2,23 +2,25 @@
   "schema_version": 1,
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
-  "version": "1.0.7+0",
-  "asset_name": "FCI-1.0.7-TPC_T025B00099.bin",
-  "bytes": 174595,
-  "file_sha256": "ef2e391a21cb46a6683c76eb312be53d4d3f42f954e473813e5be3f553004a71",
+  "version": "1.0.8+0",
+  "asset_name": "FCI-1.0.8-TPC_T025B00099.bin",
+  "bytes": 175603,
+  "file_sha256": "648cf34484e6c052db1e0329926e893a715a3f177deff90356b48df6018478d2",
   "supported_names": [
     "TPC_T025B00099"
   ],
-  "release_tag": "fci-v1.0.7+0",
+  "release_tag": "fci-v1.0.8+0",
   "requires_authentication": false,
-  "notes": "FCI 1.0.7（僅 TPC_T025B00099）：新增由維護 App 1.1.38 開關的持續 ADC 電流量測，約每秒更新、讀回確認、斷線與重開機預設停止。補上 ADC 初始化與併行鎖，讀取失敗／過期／超出範圍不作為 0 A；負載歷史改用實際 ADC，取消固定 12.3 A 測試值。保持原單次讀取、事件測試 60 秒停止及既有設定。使用原校正係數，實體感測器與安培準確度尚待驗證，非真 RMS 宣稱。軟體控制、ADC 換算及 App 測試通過，原 MCUboot 簽章已驗證；依使用者選擇，尚未安裝到實體 00099。",
+  "notes": "首次身分轉換版：僅適用 TPC_T025B00099。請先更新 App 1.1.39，再讓 App 自動選擇此檔案。首次開機把原本名稱、MAC 與晶片識別保存在獨立設定區；不改變 ID，保留電流量測與原設定。後續再檢查更新可取得共用版 1.0.9。軟體測試與簽章驗證通過；本次未直接更新實體板，請由使用者自行 App OTA。",
+  "identity_required": false,
+  "minimum_app_version": "1.1.39+41",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "2TdfUTi98YCrBZlo",
-    "asset_name": "FCI-1.0.7-TPC_T025B00099.bin.enc",
-    "bytes": 174611,
-    "file_sha256": "c499970c603ed57a32e180587bbfaa72c9c7db22c21660fb07d608a26a606137",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.7+0/FCI-1.0.7-TPC_T025B00099.bin.enc"
+    "nonce_base64": "4IGmeE9M5ywlDLLo",
+    "asset_name": "FCI-1.0.8-TPC_T025B00099.bin.enc",
+    "bytes": 175619,
+    "file_sha256": "c8e99a8a33ce6b99d050861eb0648e43b5d17b0fbaca0e57a7802df2283ca5a9",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.8+0/FCI-1.0.8-TPC_T025B00099.bin.enc"
   }
 }
