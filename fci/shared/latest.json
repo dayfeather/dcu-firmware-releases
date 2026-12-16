@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "product": "FCI",
+  "hardware_id": "nrf52832-qfaa",
+  "version": "1.0.9+0",
+  "asset_name": "FCI-1.0.9-shared.bin",
+  "bytes": 175312,
+  "file_sha256": "b9d7da1aebbec8454285485c706c3c308db5646443dca7e98e01a2a3d2c5e654",
+  "supported_names": [
+    "TPC_T025B00099",
+    "TPC_T025B00100"
+  ],
+  "release_tag": "fci-v1.0.9+0",
+  "requires_authentication": false,
+  "notes": "共用版：00099 與 00100 使用完全相同的韌體檔。必須先各自完成 1.0.8 身分轉換，並使用 App 1.1.39。從獨立設定區讀取原本 ID、MAC 與金鑰識別；缺少或損壞的 ID 不會被預設值取代。App 在確認新版前核對身分不變。軟體測試與簽章驗證通過；本次未直接更新實體板，請由使用者自行 App OTA。",
+  "identity_required": true,
+  "minimum_app_version": "1.1.39+41",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "key_id": "c08b78c70ee9fe58",
+    "nonce_base64": "nAU7QqQORkJbO3Jc",
+    "asset_name": "FCI-1.0.9-shared.bin.enc",
+    "bytes": 175328,
+    "file_sha256": "75f95f23209703e2d517768f8af3cc20f1363792f7b38d3a91738656e4f9bf8c",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.9+0/FCI-1.0.9-shared.bin.enc"
+  }
+}
