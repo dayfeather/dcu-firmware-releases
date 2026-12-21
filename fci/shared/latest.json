@@ -2,27 +2,27 @@
   "schema_version": 1,
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
-  "version": "1.0.10+0",
-  "asset_name": "FCI-1.0.10-shared.bin",
-  "bytes": 175882,
-  "file_sha256": "c0db63a6f9c5472fa8731ff684be0504f81d7e1026be6d3ad6f65e8be53bb673",
+  "version": "1.0.11+0",
+  "asset_name": "FCI-1.0.11-shared.bin",
+  "bytes": 176042,
+  "file_sha256": "3ead3f7dd3f1d244bb1fae4e630ec99b9d1eac61808f2b44d31179807edbffc2",
   "supported_names": [
     "TPC_T025B00099",
     "TPC_T025B00100"
   ],
-  "release_tag": "fci-v1.0.10+0",
+  "release_tag": "fci-v1.0.11+0",
   "requires_authentication": false,
   "identity_required": true,
   "supports_renumbered_identity": true,
-  "minimum_app_version": "1.1.44+46",
-  "notes": "自製 FCI 可由 dev 帳號修改末五碼序號，保存後重新上電生效。首次轉換仍須先更新對應設備的 1.0.8。",
+  "minimum_app_version": "1.1.45+47",
+  "notes": "自製 FCI 可由 dev 帳號修改末五碼序號，保存並回覆後自動重啟，不需手動重新上電。首次轉換仍須先更新對應設備的 1.0.8。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "c6TjA/HozKTgLAqi",
-    "asset_name": "FCI-1.0.10-shared.bin.enc",
-    "bytes": 175898,
-    "file_sha256": "f45a57e36ac4b7204d017dff969cde5eb2beb2f22efc61cc14d2187ec4ed3ac5",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.10+0/FCI-1.0.10-shared.bin.enc"
+    "nonce_base64": "MlhsjsvcGpGRDurE",
+    "asset_name": "FCI-1.0.11-shared.bin.enc",
+    "bytes": 176058,
+    "file_sha256": "62decf79258efc74a470653d61cf3d08951c2ec5fd8bd786edc0d95d74013376",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.11+0/FCI-1.0.11-shared.bin.enc"
   }
 }
