@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "product": "FCI",
+  "hardware_id": "nrf52832-qfaa",
+  "version": "1.0.14+4",
+  "asset_name": "FCI-00099-direct-1.0.14+4.bin",
+  "bytes": 175791,
+  "file_sha256": "01ff3eb04896ae30e91c219dbcff6f50a3fb583ec0502e1c55e2371c263a595b",
+  "supported_names": [
+    "TPC_T025B00099"
+  ],
+  "release_tag": "fci-00099-v1.0.14+4",
+  "requires_authentication": false,
+  "identity_required": true,
+  "supports_renumbered_identity": false,
+  "minimum_app_version": "1.1.47+49",
+  "notes": "適用於已驗證的 TPC_T025B00099 磁簧板，P0.20 接磁簧，P0.21 已解除硬體重置功能。磁鐵連續吸滿 3 秒後啟動廣播，紅黃一起長亮兩次，再單獨閃黃燈三次。持續吸住只觸發一次，放開後可再次操作。已在此板完成 OTA、重啟及燈號確認。這是保留設備身分的專用 OTA，其他硬體配置請使用對應版本。",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "key_id": "c08b78c70ee9fe58",
+    "nonce_base64": "U2BDXuLOVk0MOiey",
+    "asset_name": "FCI-00099-direct-1.0.14+4.bin.enc",
+    "bytes": 175807,
+    "file_sha256": "495e47d41d08132a181e7faa1f57e624ada5257851c1d9c62cbe3f6bff399604",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-00099-v1.0.14+4/FCI-00099-direct-1.0.14+4.bin.enc"
+  }
+}
