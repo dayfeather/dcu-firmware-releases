@@ -2,27 +2,27 @@
   "schema_version": 1,
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
-  "version": "1.0.13+0",
-  "asset_name": "FCI-1.0.13-shared.bin",
-  "bytes": 176126,
-  "file_sha256": "b1b3e09262c5e8a93e8c594f9ed75c5b1d3ac52d68196bca569ca1c208fb5399",
+  "version": "1.0.14+0",
+  "asset_name": "FCI-1.0.14-shared.bin",
+  "bytes": 176175,
+  "file_sha256": "25733176847b05b3c5c264b9609dd3d40240e2ec1795f0015cc4e788f20eeb71",
   "supported_names": [
     "TPC_T025B00099",
     "TPC_T025B00100"
   ],
-  "release_tag": "fci-v1.0.13+0",
+  "release_tag": "fci-v1.0.14+0",
   "requires_authentication": false,
   "identity_required": true,
   "supports_renumbered_identity": true,
   "minimum_app_version": "1.1.45+47",
-  "notes": "上電等待磁簧，吸附 3–5 秒後放開，亮燈約 1 秒並啟動廣播。每次重新啟動均等待磁簧。LED1 P0.09、LED2 P0.10，高電位點亮。",
+  "notes": "上電等待磁簧，吸附 3–5 秒後放開，亮燈約 1 秒並啟動廣播。正常上電等待磁簧；OTA 尚未確認的新映像啟動時自動廣播，讓 App 重新連線驗證與確認。LED1 P0.09、LED2 P0.10，高電位點亮。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "YzU2GeAJlgoBEWYg",
-    "asset_name": "FCI-1.0.13-shared.bin.enc",
-    "bytes": 176142,
-    "file_sha256": "8524981cafce343f68eb22d182a733890219fa6ef6a8c733afdf3b6933d503f1",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.13+0/FCI-1.0.13-shared.bin.enc"
+    "nonce_base64": "LYZ9zUXPLw7mNGZV",
+    "asset_name": "FCI-1.0.14-shared.bin.enc",
+    "bytes": 176191,
+    "file_sha256": "ba9562f54bf517854f1c0bc00a5da94f73e85534bc3dd4e780d639c349a46923",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.14+0/FCI-1.0.14-shared.bin.enc"
   }
 }
