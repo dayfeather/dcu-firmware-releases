@@ -3,25 +3,26 @@
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
   "version": "1.0.14+4",
-  "asset_name": "FCI-00099-direct-1.0.14+4.bin",
+  "asset_name": "FCI-1.0.14+4-shared.bin",
   "bytes": 175791,
   "file_sha256": "01ff3eb04896ae30e91c219dbcff6f50a3fb583ec0502e1c55e2371c263a595b",
   "supported_names": [
-    "TPC_T025B00099"
+    "TPC_T025B00099",
+    "TPC_T025B00100"
   ],
-  "release_tag": "fci-00099-v1.0.14+4",
+  "release_tag": "fci-v1.0.14+4",
   "requires_authentication": false,
   "identity_required": true,
-  "supports_renumbered_identity": false,
-  "minimum_app_version": "1.1.47+49",
-  "notes": "適用於已驗證的 TPC_T025B00099 磁簧板，P0.20 接磁簧，P0.21 已解除硬體重置功能。磁鐵連續吸滿 3 秒後啟動廣播，紅黃一起長亮兩次，再單獨閃黃燈三次。持續吸住只觸發一次，放開後可再次操作。已在此板完成 OTA、重啟及燈號確認。這是保留設備身分的專用 OTA，其他硬體配置請使用對應版本。",
+  "supports_renumbered_identity": true,
+  "minimum_app_version": "1.1.45+47",
+  "notes": "同款自製 nRF52832 FCI（TPC_T025B 系列）共用 OTA。已安裝相容 MCUboot 且已保存設備身分的板子，可用同一份韌體更新，各自保留原 ID。磁鐵連續吸滿 3 秒後開始廣播，全燈長亮兩次再閃黃燈三次；觸發測試閃黃燈，60 秒自動停止。若 P0.21 與磁簧相連且仍啟用硬體重置，吸磁鐵可能使板子重新開機，無法完成 3 秒喚醒。此版依使用者確認對整批同款設備開放，未逐片核對 P0.21。00099 已驗證燈號；00040 已完成 OTA 試開機及身分核對，磁簧燈號待現場確認。由操作人員選擇更新。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "U2BDXuLOVk0MOiey",
-    "asset_name": "FCI-00099-direct-1.0.14+4.bin.enc",
+    "nonce_base64": "PsNv5vHwSZwv19Q+",
+    "asset_name": "FCI-1.0.14+4-shared.bin.enc",
     "bytes": 175807,
-    "file_sha256": "495e47d41d08132a181e7faa1f57e624ada5257851c1d9c62cbe3f6bff399604",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-00099-v1.0.14+4/FCI-00099-direct-1.0.14+4.bin.enc"
+    "file_sha256": "ad2892475600e0e25944772f15e476132702edb087bb78a9cc1a3b172bea0093",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.14+4/FCI-1.0.14+4-shared.bin.enc"
   }
 }
