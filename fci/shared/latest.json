@@ -2,27 +2,27 @@
   "schema_version": 1,
   "product": "FCI",
   "hardware_id": "nrf52832-qfaa",
-  "version": "1.0.11+0",
-  "asset_name": "FCI-1.0.11-shared.bin",
-  "bytes": 176042,
-  "file_sha256": "3ead3f7dd3f1d244bb1fae4e630ec99b9d1eac61808f2b44d31179807edbffc2",
+  "version": "1.0.12+0",
+  "asset_name": "FCI-1.0.12-shared.bin",
+  "bytes": 176092,
+  "file_sha256": "1430a4ed4408dee6456fd50603e259ea08635963cfa88c952ca4667533040c88",
   "supported_names": [
     "TPC_T025B00099",
     "TPC_T025B00100"
   ],
-  "release_tag": "fci-v1.0.11+0",
+  "release_tag": "fci-v1.0.12+0",
   "requires_authentication": false,
   "identity_required": true,
   "supports_renumbered_identity": true,
   "minimum_app_version": "1.1.45+47",
-  "notes": "自製 FCI 可由 dev 帳號修改末五碼序號，保存並回覆後自動重啟，不需手動重新上電。首次轉換仍須先更新對應設備的 1.0.8。",
+  "notes": "修正磁簧 P0.20 低電位觸發與初始化順序。吸附 3–5 秒後放開，亮燈約 1 秒並啟動廣播。開機已吸附也會開始計時。",
   "encryption": {
     "algorithm": "AES-256-GCM",
     "key_id": "c08b78c70ee9fe58",
-    "nonce_base64": "MlhsjsvcGpGRDurE",
-    "asset_name": "FCI-1.0.11-shared.bin.enc",
-    "bytes": 176058,
-    "file_sha256": "62decf79258efc74a470653d61cf3d08951c2ec5fd8bd786edc0d95d74013376",
-    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.11+0/FCI-1.0.11-shared.bin.enc"
+    "nonce_base64": "6Nxir6/igJP5Ztwc",
+    "asset_name": "FCI-1.0.12-shared.bin.enc",
+    "bytes": 176108,
+    "file_sha256": "fc3255a696f72245d0ffccee5e7cfe3b487946f8110ef3ddf1cb8db2df592186",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-v1.0.12+0/FCI-1.0.12-shared.bin.enc"
   }
 }
