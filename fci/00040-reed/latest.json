@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "product": "FCI",
+  "hardware_id": "nrf52832-qfaa",
+  "version": "1.0.14+4",
+  "asset_name": "FCI-00040-direct-1.0.14+4-TPC_T025B00040.bin",
+  "bytes": 175791,
+  "file_sha256": "01ff3eb04896ae30e91c219dbcff6f50a3fb583ec0502e1c55e2371c263a595b",
+  "supported_names": [
+    "TPC_T025B00040"
+  ],
+  "release_tag": "fci-00040-v1.0.14+4",
+  "requires_authentication": false,
+  "identity_required": true,
+  "supports_renumbered_identity": false,
+  "minimum_app_version": "1.1.48+50",
+  "notes": "00040 磁簧板專用 OTA。TPC_T025B00040 已從 1.0.11+0 無線上傳並試開機至 1.0.14+4，重新連線後已核對原身分。磁鐵連續吸滿 3 秒時，設計燈號為全燈長亮兩次、再閃黃燈三次。發布時，00040 的磁簧燈號仍待現場目視確認。手機 App 1.1.48（50）起會依保存的晶片身分查詢此版本。",
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "key_id": "c08b78c70ee9fe58",
+    "nonce_base64": "ia8YV+/B2f82HjSP",
+    "asset_name": "FCI-00040-direct-1.0.14+4-TPC_T025B00040.bin.enc",
+    "bytes": 175807,
+    "file_sha256": "45d3a037c7a15b1faf75ac72cfda083c2020eb1d7a55e02109e256cbba89cee5",
+    "download_url": "https://github.com/dayfeather/dcu-firmware-releases/releases/download/fci-00040-v1.0.14+4/FCI-00040-direct-1.0.14+4-TPC_T025B00040.bin.enc"
+  }
+}
